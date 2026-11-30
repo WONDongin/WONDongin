@@ -101,9 +101,4 @@
 
 <br/>
 
-### Algorithm Profile
-<a href="https://solved.ac/bangsa100">
-  <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=bangsa100"  width="100%"/>
-</a>
-
 ![graph](https://raw.githubusercontent.com/WONDongin/ps-record/HEAD/graph.png)
