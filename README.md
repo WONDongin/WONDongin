@@ -92,13 +92,6 @@
 - JWT 인증 및 관리자·상담사 역할별 접근 제어
 - GitHub Actions 기반 테스트·빌드 자동화
 
-### ⌨️ Jibangyoung Groupware &nbsp;&nbsp;&nbsp;&nbsp;[![GitHub](https://img.shields.io/badge/Repo-Jibangyoung%20Groupware%20-3aceac?logo=github)](https://github.com/WONDongin/project-jibangyoung-groupware)
-> 정책 추천 + 커뮤니티 + 지역 기반 설문 서비스
-
-- OAuth2 + JWT 기반 인증 및 Role 기반 접근 제어
-- 활동 로그 기반 멘토 점수 산정 및 자동 승급 시스템 구현
-- Domain → Application → UI Layer 구조의 모듈형 모놀리식 설계
-
 <br/>
 
 ![graph](https://raw.githubusercontent.com/WONDongin/ps-record/HEAD/graph.png)
