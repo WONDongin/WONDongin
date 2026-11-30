@@ -94,4 +94,10 @@
 
 <br/>
 
+<a href="https://solved.ac/ko/u/bangsa100">
+  <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=bangsa100" width="100%" alt="Solved.ac Profile"/>
+</a>
+
+<br>
+
 ![graph](https://raw.githubusercontent.com/WONDongin/ps-record/HEAD/graph.png)
