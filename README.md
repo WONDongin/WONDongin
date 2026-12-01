@@ -69,21 +69,22 @@
 > React · Spring Boot 기반으로 개발 중인 2인 협업 프로젝트
 
 ### ⌨️ DIHS CRM &nbsp;&nbsp;&nbsp;&nbsp;[![GitHub](https://img.shields.io/badge/Repo-CRM%20-3aceac?logo=github)](https://github.com/WONDongin/project-crm)
-> 수동으로 관리되던 상담 및 고객 관리 프로세스를  
-> 체계화하기 위해 설계한 운영형 CRM 시스템
+> 상담 신청부터 담당자 배정, 상담 이력 관리까지 지원하는 운영형 CRM 시스템 <br>
+> 서비스 설계·개발·테스트·배포까지 진행한 2인 협업 프로젝트
 
-- 고객 정보와 상담 이력을 분리한 데이터 구조 설계
-- JWT 인증 및 관리자·상담사 역할별 접근 제어
-- GitHub Actions 기반 테스트·빌드 자동화
+- JWT·HttpOnly Cookie 기반 인증 및 역할별 접근 제어
+- 고객 일괄 배정 및 비관적 락 기반 동시성 제어
+- Scheduler 기반 고객 자동 알림 및 중복 생성 방지
+- 서버 페이징·연관 엔티티 조회 최적화
+- GitHub Actions CI 구축 및 Render·Vercel·Neon 기반 서비스 배포
 
 ### 🍚 Zipbob PICK &nbsp;&nbsp;&nbsp;&nbsp;[![GitHub](https://img.shields.io/badge/Repo-Zipbob%20PICK-3aceac?logo=github)](https://github.com/WONDongin/zipbob_app)
-> 메뉴 추천과 레시피 탐색을 제공하는 Flutter · Spring Boot 모바일 서비스 <br>
-> 서비스 설계부터 개발·자동 테스트·배포까지 진행한 2인 협업 프로젝트
+> 메뉴 추천과 레시피 탐색을 제공하는 Flutter · Spring Boot 모바일 서비스 <Br>
+> 앱·관리자 웹 개발부터 자동 테스트까지 진행한 2인 협업 프로젝트 
 
-- JWT·Refresh Token 기반 인증 및 이메일 인증 구현
-- 관리자 메뉴·이미지 관리 및 트랜잭션 처리
-- PostgreSQL 통합 테스트 및 GitHub Actions CI 구축
-- Render·Vercel·Neon 기반 서비스 배포 및 운영 환경 구성
+- JWT 인증·이메일 인증·비밀번호 재설정 구현
+- 관리자 메뉴 관리·이미지 업로드 및 트랜잭션 처리
+- PostgreSQL 통합 테스트·HTTP 테스트·GitHub Actions CI 구축
 
 ### 🎬 ShortsFlow AI &nbsp;&nbsp;&nbsp;&nbsp;[![GitHub](https://img.shields.io/badge/Repo-ShortsFlow%20AI-3aceac?logo=github)](https://github.com/WONDongin/shortsflow-ai)
 > MP4를 업로드하면 자막이 포함된 쇼츠와 썸네일을 생성하는 React · FastAPI 영상 편집 서비스  
