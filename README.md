@@ -77,7 +77,7 @@
 - PostgreSQL 영상 메타데이터·분석 결과·워크플로우 상태 저장 및 동일 영상의 중복 실행 방지
 
 ### 🍚 Zipbob PICK &nbsp;&nbsp;&nbsp;&nbsp;[![GitHub](https://img.shields.io/badge/Repo-Zipbob%20PICK-3aceac?logo=github)](https://github.com/WONDongin/zipbob_app)
-> 메뉴 추천과 레시피 탐색을 제공하는 Flutter · Spring Boot 모바일 서비스
+> 메뉴 추천과 레시피 탐색을 제공하는 Flutter · Spring Boot 모바일 서비스 <br>
 > 서비스 설계부터 개발·자동 테스트·배포까지 진행한 2인 협업 프로젝트
 
 - JWT·Refresh Token 기반 인증 및 이메일 인증 구현
