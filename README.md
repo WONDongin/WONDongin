@@ -77,12 +77,13 @@
 - PostgreSQL 영상 메타데이터·분석 결과·워크플로우 상태 저장 및 동일 영상의 중복 실행 방지
 
 ### 🍚 Zipbob PICK &nbsp;&nbsp;&nbsp;&nbsp;[![GitHub](https://img.shields.io/badge/Repo-Zipbob%20PICK-3aceac?logo=github)](https://github.com/WONDongin/zipbob_app)
-> 메뉴 추천과 레시피 탐색을 제공하는 Flutter · Spring Boot 모바일 서비스  
-> 앱·관리자 웹 개발부터 자동 테스트까지 진행한 2인 협업 프로젝트
+> 메뉴 추천과 레시피 탐색을 제공하는 Flutter · Spring Boot 모바일 서비스
+> 서비스 설계부터 개발·자동 테스트·배포까지 진행한 2인 협업 프로젝트
 
-- JWT 인증·이메일 인증·비밀번호 재설정 구현
-- 관리자 메뉴 관리·이미지 업로드 및 트랜잭션 처리
-- PostgreSQL 통합 테스트·HTTP 테스트·GitHub Actions CI 구축
+- JWT·Refresh Token 기반 인증 및 이메일 인증 구현
+- 관리자 메뉴·이미지 관리 및 트랜잭션 처리
+- PostgreSQL 통합 테스트 및 GitHub Actions CI 구축
+- Render·Vercel·Neon 기반 서비스 배포 및 운영 환경 구성
 
 ### ⌨️ DIHS CRM &nbsp;&nbsp;&nbsp;&nbsp;[![GitHub](https://img.shields.io/badge/Repo-CRM%20-3aceac?logo=github)](https://github.com/WONDongin/project-crm)
 > 수동으로 관리되던 상담 및 고객 관리 프로세스를  
