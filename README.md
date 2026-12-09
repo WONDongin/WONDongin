@@ -64,9 +64,15 @@
 <br/>
 
 ### Highlight Projects
-### 🏡 도화마을 &nbsp;&nbsp;&nbsp;&nbsp;[![GitHub](https://img.shields.io/badge/Repo-Dohwa%20Village-3aceac?logo=github)](https://github.com/WONDongin/dohwa-village)
-> 캐릭터로 2D 도트 마을을 돌아다니며 건물마다 다른 콘텐츠를 만나는 웹 놀이터  
-> React · Spring Boot 기반으로 개발 중인 2인 협업 프로젝트
+### 📦 이커머스 주문 예외 처리 백오피스 &nbsp;&nbsp;&nbsp;&nbsp;[![GitHub](https://img.shields.io/badge/Repo-Ecommerce-3aceac?logo=github)](https://github.com/WONDongin/ecommerce-order-exception)
+> 환불 누락 후보를 탐지하고, AI가 작성한 처리안을 운영자가 검토하는 이커머스 백오피스 <br>
+> 주문 운영·AI 분석 서비스 분리와 AWS 독립 배포를 목표로 개발 중인 개인 프로젝트
+
+- Spring Batch 기반 환불 누락 탐지 및 실패 후 재시작 검증 계획
+- Amazon SQS 기반 비동기 분석 요청과 메시지 재전달 시 중복 저장 방지 설계
+- Spring AI Tool Calling과 LLM 기반 환불 이력·정책 조회 및 처리안 작성 설계
+- PostgreSQL 스키마·접속 계정 분리 및 Next.js 운영자 검토 화면 설계
+- AWS ECS on EC2 기반 두 서비스 독립 배포 예정
 
 ### ⌨️ DIHS CRM &nbsp;&nbsp;&nbsp;&nbsp;[![GitHub](https://img.shields.io/badge/Repo-CRM%20-3aceac?logo=github)](https://github.com/WONDongin/project-crm)
 > 상담 신청부터 담당자 배정, 상담 이력 관리까지 지원하는 운영형 CRM 시스템 <br>
