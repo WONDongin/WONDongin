@@ -100,12 +100,6 @@
 - n8n 웹훅으로 편집 단계 자동화, React에서 진행·완료·실패 상태 표시 및 결과 다운로드 구현
 - PostgreSQL 영상 메타데이터·분석 결과·워크플로우 상태 저장 및 동일 영상의 중복 실행 방지
 
-<br/>
-
-<a href="https://solved.ac/ko/u/bangsa100">
-  <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=bangsa100" width="100%" alt="Solved.ac Profile"/>
-</a>
-
 <br>
 
 ![graph](https://raw.githubusercontent.com/WONDongin/ps-record/HEAD/graph.png)
